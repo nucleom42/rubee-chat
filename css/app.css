@@ -1,0 +1,189 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #fdf6a5;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+.container {
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+img {
+  width: 50px;
+  height: auto;
+  margin-top: 10px;
+}
+h1 {
+  font-size: 1.8rem;
+  margin: 10px 0;
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+  img {
+    width: 60px;
+  }
+}
+
+.chat-container {
+  max-width: 700px;
+  margin: 40px auto;
+  font-family: sans-serif;
+}
+
+.chat-title {
+  margin-bottom: 20px;
+}
+
+.chat-input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+.chat-send-btn {
+  padding: 12px 20px;
+  background: #4b8bff;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.chat-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 500px;
+}
+
+/* MESSAGE BUBBLES */
+
+.chat-message {
+  max-width: 70%;
+  padding: 12px 16px;
+  font-size: 15px;
+  border: 1px solid #ddd; /* same as input */
+  border-radius: 12px; /* same as input */
+  animation: fadeIn 0.25s ease;
+}
+
+/* Your messages (left) */
+.mine {
+  align-self: flex-start;
+  text-align: left;
+  background: rgba(0, 0, 0, 0.03); /* very light grey tint */
+}
+
+/* Other user's messages (right) */
+.other {
+  align-self: flex-end;
+  text-align: right;
+  background: rgba(0, 0, 0, 0.05); /* slightly darker tint for contrast */
+}
+
+.sender-label {
+  font-size: 12px;
+  opacity: 0.6;
+  margin-bottom: 4px;
+}
+
+/* SMOOTH APPEARANCE */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Container */
+.form-container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.form-title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Form wrapper */
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Inputs */
+.form-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: border-color 0.2s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #4f8cff;
+}
+
+/* Button */
+.form-btn {
+  width: 35%;
+  padding: 12px 0;
+  background: #64769c;
+  color: #fff;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.form-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Status message */
+.form-message {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 15px;
+  color: #0c7a28;
+  font-weight: bold;
+}
+
+/* Error message */
+.form-error {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 15px;
+  color: #ff0000;
+  font-weight: bold;
+}
